@@ -1,0 +1,25 @@
+{
+  "name": "whatsapp-scheduler-bot",
+  "version": "1.0.0",
+  "description": "A simple WhatsApp bot for scheduling messages using whatsapp-web.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chrono-node": "^2.8.4",
+    "node-cron": "^3.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "scheduler",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
